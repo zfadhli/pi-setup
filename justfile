@@ -12,3 +12,6 @@ audit:
 
 test:
   @echo "no test suite yet — audit is the test"; just audit
+
+browser: # browser-lite matrix check (starts both CDP engines)
+  skills/browser-lite/scripts/selftest.sh

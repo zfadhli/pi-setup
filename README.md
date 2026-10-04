@@ -34,6 +34,7 @@ Measured here on a repo-tour reference task (n=1): −28% output tokens, −37% 
 | `skills/repo-map/` | `/skill:repo-map` — <5k-token repo tours (eza + tokei) |
 | `skills/data-tasks/` | `/skill:data-tasks` — jq/yq/sd/just/mise/watchexec recipes |
 | `skills/git-workflow/` | `/skill:git-workflow` — gh --json for agents, lazygit for humans |
+| `skills/browser-lite/` | `/skill:browser-lite` — CDP browsing: lightpanda first, obscura fallback, screenshots/PDF/stealth via `scripts/browse.mjs` |
 | `extensions/modern-tools.ts` | Blocks `grep`/`find`/`ls` with redirect + `repo_map` tool |
 | `AGENTS.md` | Preference bullets — copy to `~/.pi/agent/AGENTS.md` for global effect |
 
@@ -41,6 +42,11 @@ Measured here on a repo-tour reference task (n=1): −28% output tokens, −37% 
 
 - `just -l` to discover repo tasks (this repo's `justfile` has `map`/`audit`/`test`).
 - `/skill:modern-search`, `/skill:repo-map`, `/skill:data-tasks` to force-load a skill.
+- `just browser` to run the browser-lite matrix check; `skills/browser-lite/scripts/serve.sh` to start both CDP engines (lightpanda `9222`, obscura `9223`).
+
+## Requirements (browser-lite only)
+
+`lightpanda` (nightly binary in `PATH`) and `obscura` on `PATH`; `npm install` at the repo root for `puppeteer-core`.
 - The extension auto-redirects legacy tool calls; follow its message.
 
 ## Layout
