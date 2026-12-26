@@ -34,6 +34,7 @@ Measured here on a repo-tour reference task (n=1): −28% output tokens, −37% 
 | `skills/repo-map/` | `/skill:repo-map` — <5k-token repo tours (eza + tokei) |
 | `skills/data-tasks/` | `/skill:data-tasks` — jq/yq/sd/just/mise/watchexec recipes |
 | `skills/git-workflow/` | `/skill:git-workflow` — gh --json for agents, lazygit for humans |
+| `skills/branch-pr/` | `/skill:branch-pr` — branch from main, open PR with `gh pr create` |
 | `skills/browser-lite/` | `/skill:browser-lite` — CDP browsing: lightpanda first, obscura fallback, screenshots/PDF/stealth via `scripts/browse.mjs` |
 | `extensions/modern-tools.ts` | Blocks `grep`/`find`/`ls` with redirect + `repo_map` tool |
 | `AGENTS.md` | Preference bullets — copy to `~/.pi/agent/AGENTS.md` for global effect |
